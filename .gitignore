@@ -1,0 +1,5 @@
+/local-examples/
+*.xlsx
+*.png
+__pycache__/
+*.py[cod]
